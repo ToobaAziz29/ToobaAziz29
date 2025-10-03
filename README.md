@@ -1,3 +1,5 @@
+# 👋 Hi, I'm Tooba Aziz 
+
 # 💫 About Me:
 I began my coding journey with C++ and Java, which built a strong foundation in programming and problem-solving. Over time, I shifted my focus to Python, exploring libraries like Pandas, NumPy, Matplotlib, and Seaborn for data analysis and visualization.<br><br>Now, I’m aspiring to specialize in Artificial Intelligence, step by step, with the goal of becoming a skilled AI developer who can create meaningful and intelligent solutions.
 
